@@ -10,13 +10,3 @@
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
 
 </div>
-
----
-
-### 👋 Hey there!
-
-I code in my free time, just for fun.
-Feel free to look around my repos.
-
-💬 Questions, ideas or bugs? Just open an **issue** in the repo.
-⭐ If you like something, a star makes my day!
