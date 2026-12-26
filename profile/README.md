@@ -1,12 +1,8 @@
-<div align="center">
+<img src="./banner.svg" alt="PROPANISEN: we build a private server for the anime game with the emergency food, and everything around it" width="100%">
 
-<img src="./banner.svg" alt="Hello, I'm propanisen" width="100%" />
+<a href="https://github.com/propanisen/Grasscutter"><img src="./grasscutter.svg" alt="Grasscutter: the private server, made for playing the story" width="100%"></a>
 
-<br/><br/>
-
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white)
-
-</div>
+<a href="https://github.com/propanisen/GCLauncher"><img src="./gclauncher.svg" alt="GCLauncher: starts the game with your server, on Linux and Windows" width="49%"></a>
+<a href="https://github.com/propanisen/Grasscutter-Resource"><img src="./resource.svg" alt="Grasscutter-Resource: the quests, maps and numbers the server plays with" width="49%"></a>
+<a href="https://github.com/propanisen/Grasscutter-Android"><img src="./android.svg" alt="Grasscutter-Android: builds the app for playing on your own server on a phone" width="49%"></a>
+<a href="https://github.com/propanisen/hk4e-patch-universal"><img src="./patch.svg" alt="hk4e-patch-universal: lets the game client talk to a private server" width="49%"></a>
